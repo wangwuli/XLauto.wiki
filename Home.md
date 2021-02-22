@@ -1,2 +1,2 @@
 Welcome to the XLauto wiki!
-![](https://github.com/wangwuli/XLauto/blob/master/other/show/home.png)
+![111](https://github.com/wangwuli/XLauto/blob/master/other/show/home.png)
